@@ -24,6 +24,7 @@ const WORKERS_DATA = [
   {id:'46053495',ap:'ALTEZ LANDEO',nm:'RAUL ANDRE',gr:'PROYECTOS',ca:'JEFE DE PROYECTOS Y NUEVOS NEGOCIOS',tu:'09:00 - 18:00',email:'raltez@akamai.com.pe',jefeEmail:'ngranados@akamai.com.pe',jefeNombre:'NOEL ALONSO GRANADOS SAENZ',jefeWid:'43903530'},
   {id:'72726407',ap:'SAAVEDRA VIGO',nm:'MARIANA ROCIO',gr:'PROYECTOS',ca:'ARQUITECTA DE NUEVOS PROYECTOS',tu:'09:00 - 18:00',email:'msaavedra@akamai.com.pe',jefeEmail:'raltez@akamai.com.pe',jefeNombre:'RAUL ANDRE ALTEZ LANDEO',jefeWid:'46053495'},
   {id:'76577354',ap:'TAFUR QUISPE',nm:'ROSA LINDA',gr:'PROYECTOS',ca:'ASISTENTE DE PROYECTOS',tu:'09:00 - 18:00',email:'rtafur@akamai.com.pe',jefeEmail:'raltez@akamai.com.pe',jefeNombre:'RAUL ANDRE ALTEZ LANDEO',jefeWid:'46053495'},
+  {id:'45582110',ap:'NAVARRO GARCIA',nm:'SANDY GERALDINE',gr:'PROYECTOS',ca:'COORDINADORA DE POSTVENTA',tu:'09:00 - 18:00',email:'snavarro@akamai.com.pe',jefeEmail:'raltez@akamai.com.pe',jefeNombre:'RAUL ANDRE ALTEZ LANDEO',jefeWid:'46053495'},
   {id:'74071705',ap:'PEREZ ZAMBRANO',nm:'LESLY MAGNOLIA',gr:'COBRANZAS',ca:'ASISTENTE DE ADMINISTRACION DE VENTAS',tu:'09:00 - 18:00',email:'lzambrano@akamai.com.pe',jefeEmail:'gsarco@akamai.com.pe',jefeNombre:'GUSTAVO ADOLFO SARCO CUELLAR',jefeWid:'41084859'},
   {id:'71526127',ap:'CANO SANCHEZ',nm:'ANDREA KATHERINE',gr:'ADMINISTRACION Y FINANZAS',ca:'ASISTENTE DE ADMINISTRACION Y FINANZAS',tu:'09:00 - 18:00',email:'acano@akamai.com.pe',jefeEmail:'aguardamino@akamai.com.pe',jefeNombre:'ALDO JESUS GUARDAMINO RIOS',jefeWid:'41318261'},
 ];
